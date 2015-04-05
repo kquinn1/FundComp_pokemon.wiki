@@ -56,18 +56,22 @@ void setIV_HP(): This function should accurately calculated the IV_HP of a pokem
 TODO: change the function from declaring IV_HP from a random number between 0 and 15 to be a combination of the last binary digit of each of the IV variables. Need a way to convert binary to decimal and vice versa.
 
 void setAttack(): this calculates the attack of a pokemon from base_A, IV_A, and EV_A using a specific formula.
+[[http://cdn.bulbagarden.net/upload/d/d6/Statcalc_gen12.png]]
 
 void setDef(): this calculates the defense of a pokemon from base_D, IV_D, and EV_D using a specific formula.
+[[http://cdn.bulbagarden.net/upload/d/d6/Statcalc_gen12.png]]
 
 void set_spec_A(): this calculates the special attack of a pokemon from base_Spec, IV_Spec, and EV_Spec using a specific formula.
+[[http://cdn.bulbagarden.net/upload/d/d6/Statcalc_gen12.png]]
 
 void set_spec_D():this calculates the special defense of a pokemon from base_Spec, IV_Spec, and EV_Spec using a specific formula.
+[[http://cdn.bulbagarden.net/upload/d/d6/Statcalc_gen12.png]]
 
 void setSpeed():this calculates the speed of a pokemon from base_Speed, IV_Speed, and EV_Speed using a specific formula.
+[[http://cdn.bulbagarden.net/upload/d/d6/Statcalc_gen12.png]]
 
 void setHP():this calculates the attack of a pokemon from base_HP, IV_HP, and EV_HP using a specific formula.
-
-string getName(): returns the name of a pokemon. In the future, this future may become obsolete.
+[[http://cdn.bulbagarden.net/upload/d/d4/HP_calc.png]]
 
 int getAttack: returns the attack statistic of a pokemon. Will be used to calculate damage, etc.
 
@@ -87,3 +91,8 @@ int getLevel(): returns the level of a pokemon.
 
 void updateLevel(int): updates the level of a pokemon by increasing by int. TODO: change this to be an accurate calculation of a level based on statistics. 
 
+### Resources used: #
+[[http://bulbapedia.bulbagarden.net/wiki/Stats][http://bulbapedia.bulbagarden.net/wiki/Stats]]
+[[http://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_base_stats_(Generation_I)][http://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_base_stats_(Generation_I)]]
+[[http://bulbapedia.bulbagarden.net/wiki/Individual_values][http://bulbapedia.bulbagarden.net/wiki/Individual_values]]
+[[http://bulbapedia.bulbagarden.net/wiki/Effort_values][http://bulbapedia.bulbagarden.net/wiki/Effort_values]]
