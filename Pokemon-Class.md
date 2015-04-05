@@ -87,6 +87,3 @@ int getLevel(): returns the level of a pokemon.
 
 void updateLevel(int): updates the level of a pokemon by increasing by int. TODO: change this to be an accurate calculation of a level based on statistics. 
 
-
-
-
