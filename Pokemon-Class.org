@@ -52,7 +52,15 @@ int HP: Represents the health of a pokemon. It is the number of "damage points" 
 *TODO: Each pokemon should have 4 Attacks. This can be implemented using composition. The code is currently commented out in Pokemon.h. Should have a way to update what attacks there are, using a virtual void function. The function will be defined in a specific Pokemon class. In reality, the player will not utilize the game enough for there to be a need to allow the user to change what attacks the pokemon has. I think it would be easiest for the Pokemon to have set moves.*
 
 ** Public member functions:
-void updateEVs(int): allows for EVs to be updated based on experience. Currently inaccurate.
+
+Pokemon(string Name, int level, int base_A, int base_D, int base_Spec, int base_Speed, int base_HP):
+constructor sets these variables to values passed in. As inheritance is added, the constructor needs to be modified.
+
+void updateEVs(int): allows for EVs to be updated based on experience. *Currently inaccurate.*
+
+void setIVs(): function sets IVs to random number between 0 and 15. Calls to setIV_HP().
+
+void intiEVs(): function initializes EVs to 0.
 
 void setIV_HP(): This function should accurately calculated the IV_HP of a pokemon based on the other IV variables. 
 *TODO: change the function from declaring IV_HP from a random number between 0 and 15 to be a combination of the last binary digit of each of the IV variables. Need a way to convert binary to decimal and vice versa.*
