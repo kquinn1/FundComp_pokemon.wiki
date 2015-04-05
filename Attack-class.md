@@ -1,4 +1,7 @@
 Attack.cpp & Attack.h
+
+Documentation written by: Katie Quinn
+
 Pokemon fight using attacks. Attacks will be implemented using composition.
 
 #Private variables:#
