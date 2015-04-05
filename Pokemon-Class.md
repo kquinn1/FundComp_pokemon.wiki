@@ -1,4 +1,5 @@
 Pokemon Class: Pokemon.cpp & Pokemon.h
+
 Documentation written by Katie Quinn
 
 Note: the class represents Pokemon using Generation 1 rules/classifications. For example, there is only one special IV, EV, and base statistic as opposed to a special attack IV, EV, and base as well as a special defense IV, EV, and base statistic.
