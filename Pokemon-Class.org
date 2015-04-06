@@ -156,6 +156,8 @@ void setBaseSpeed(int): Called in species class to set a species base speed.
 
 void setBaseHP(int): Called in species class to set a species base HP (health).
 
+*TODO: Add a function that calls to update EVs maybe, updates statistics, maybe level, every time a pokemon has battled.*
+
 *** Resources used: 
 [[http://bulbapedia.bulbagarden.net/wiki/Stats][http://bulbapedia.bulbagarden.net/wiki/Stats]]
 [[http://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_base_stats_(Generation_I)][http://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_base_stats_(Generation_I)]]
