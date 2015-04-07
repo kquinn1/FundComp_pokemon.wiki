@@ -13,8 +13,6 @@ Derived classes: Types, then species.
 ** Private variables:
 int level: represents the level of a pokemon. Starts at 1. Determines the attack, defense, special attack, special defense, speed, and HP of a pokemon using formulas shown in this article.
 
-string Name: contains the pokemon's name (species). 
-
 string type: contains the pokemon's type e.g. electrical, fire, etc.
 
 *** Explanation of base stats:
@@ -78,16 +76,16 @@ int HP: Represents the health of a pokemon. It is the number of "damage points" 
 
 ** Public member functions:
 
-Pokemon(string Name, int level, int base_A, int base_D, int base_Spec, int base_Speed, int base_HP):
-constructor sets these variables to values passed in. As inheritance is added, the constructor needs to be modified.
+Pokemon(int level):
+constructor sets the level of the pokemon. Other functions set/determine the other variables.
 
-void updateEVs(int): allows for EVs to be updated based on experience. *Currently inaccurate.*
+*TODO: add functions to reflect set functions for base variables, etc*
 
 void setIVs(): function sets IVs to random number between 0 and 15. Calls to setIV_HP().
 
 void intiEVs(): function initializes EVs to 0.
 
-void updateEV_A(int): updates EV_A by adding the integer passed.
+void updateEV_A(int): updates EV_A by adding the integer passed. allows for EVs to be updated based on the base stats of the pokemon they beat.
 
 void updateEV_D(int)
 
